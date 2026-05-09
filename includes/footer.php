@@ -1,0 +1,4 @@
+<hr>
+<footer>© 2026</footer>
+</body>
+</html>
